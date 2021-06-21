@@ -1,1 +1,1 @@
-Space Shooter
+Space shooter arcade game
