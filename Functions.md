@@ -1,4 +1,4 @@
-Main
-Player 
-Enemy
-Bullet
+Main.html
+Player.js
+Enemy.js
+Bullet.js
