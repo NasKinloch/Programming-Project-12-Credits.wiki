@@ -6,5 +6,5 @@ The aliens will have three different forms, Kamikaze which is a alien who tries 
 There is also bosses after every 5 mins a boss will spawn which use highly improved guns compared to normal aliens meaning you will be forced to move around more as well as the reason that the have a lot of health.
 You have 3 lives to survive as long as you can, meaning once your hit 3 times your dead and once you're dead you start over.
 
-Notice: the aliens will only move in a straight line towards the player
+Notice: the aliens will only move in a straight line towards the player and will speed up as time increases but speed will cap (cap not defined yet)
 
