@@ -1,11 +1,11 @@
 Functions:
 MainLoop - 
-Player -
+Player - 
 PlayerMove -
 Enemy -
 EnemyMove -
 KeyPressed -
 KeyReleased -
 MakeBullet -
-EnemyBullet -
+MakeEnemyBullet -
 
