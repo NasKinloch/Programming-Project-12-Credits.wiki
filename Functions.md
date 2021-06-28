@@ -1,8 +1,7 @@
-Function player{
-}
-function playerMove{
-}
-function enemy{
-}
-function enemyMove{
-}
+Functions:
+MainLoop
+Player
+PlayerMove
+Enemy
+EnemyMove
+
