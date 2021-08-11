@@ -1,0 +1,1 @@
+The game will be score based - meaning the more you kill the higher the score you can get.
